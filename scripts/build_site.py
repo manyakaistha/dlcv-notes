@@ -726,7 +726,7 @@ def week_of(page):
     return int(m.group(1)) if m else None
 
 def nav_model(pages):
-    start = [("START HERE", "Home", "index.html"), ("QUESTIONS BY TOPIC", "Past-paper topics", "past-paper-topics.html")]
+    start = [("START HERE", "Home", "index.html"), ("QUIZ 2", "Weeks 5–8 practice", "curriculum/quiz-2-study-route.html"), ("QUESTIONS BY TOPIC", "Past-paper topics (historical)", "past-paper-topics.html")]
     for label, name, rel in [("STUDY ROUTE", "Exam study route", "exam-study-guide.md"), ("ALL PAPERS", "Paper &amp; question index", "exam-question-index.md"), ("MAP", "Knowledge map", "Knowledge-Map.md"), ("SCOPE", "Curriculum map", "curriculum/curriculum-map.md")]:
         if rel in pages: start.append((label, name, pages[rel].out))
     groups = [("Start", None, start)]
@@ -738,6 +738,9 @@ def nav_model(pages):
     groups.append(("ELI12 · plain language", None, eli))
     for n in range(1, 13):
         items = [(label, name, pages[rel].out) for rel, label, name in zip(week_paths(n), ("NOTES", "EXAM GUIDE", "PAST PAPERS"), ("Study notes", "Learn &amp; prepare", "Questions &amp; worked answers")) if rel in pages]
+        practice = f"question-bank/quiz2-week-{n}-essential.md"
+        if practice in pages:
+            items.insert(0, ("QUIZ 2", "Essential PYQs", pages[practice].out))
         if items: groups.append((f"Week {n}", n, items))
     for title, prefix in (("Concepts", "notes/concepts/"), ("Paper archive", "sources/exam-papers/")):
         groups.append((title, None, [(title.upper(), html.escape(p.title), p.out) for p in sorted(pages.values(), key=lambda p: p.rel) if p.rel.startswith(prefix)]))
@@ -821,7 +824,7 @@ def home_article(pages):
         if links: cards.append(f'<div class="week-card"><span class="resource-meta">Week {n}</span><h3>Week {n}</h3><ul>{"".join(links)}</ul></div>')
     refs = [("exam-study-guide.md", "Exam study route"), ("exam-question-index.md", "Paper and question index"), ("Knowledge-Map.md", "Knowledge map"), ("curriculum/curriculum-map.md", "Curriculum map")]
     links = "".join(f'<li><a href="{pages[r].out}">{label}</a></li>' for r, label in refs if r in pages)
-    return f"""<h1>Deep Learning for Computer Vision: Notes &amp; Past Papers</h1><p>DA5006 at IIT Madras: rigorous weekly reports, exam notes and past-paper questions. Start with the <a href="eli12/eli12-start.html">ELI12 notes</a> for a plain-language first pass, then use the full reports and exam notes for precise explanations and exam preparation. Use <strong>Ask AI</strong> on a page, section or selection to explore an idea.</p><div class="hero-stats"><div><b>12</b><span>weeks</span></div><div><b>{len(manifest)}</b><span>classified questions</span></div><div><b>{len([p for p in pages if p.startswith("notes/concepts/")])}</b><span>concept notes</span></div></div><h2>Start with a question</h2><div class="resource-list"><a class="resource-card" href="past-paper-topics.html"><span class="resource-meta">Questions by topic</span><h2>Find questions on a topic</h2><p>Explore the question bank by topic and paper.</p><span class="resource-action">Browse past-paper topics →</span></a><a class="resource-card" href="eli12/eli12-start.html"><span class="resource-meta">ELI12 · Weeks 1–4</span><h2>Computer vision in plain language</h2><p>Build an intuitive first picture, then follow the links into the full report and exam notes.</p><span class="resource-action">Open the ELI12 notes →</span></a></div><h2>Weekly notes, exam guides and past papers</h2><div class="resource-grid">{''.join(cards)}</div><h2>Reference</h2><ul>{links}</ul>"""
+    return f"""<h1>Deep Learning for Computer Vision: Notes &amp; Past Papers</h1><p>DA5006 at IIT Madras: weekly reports, exam notes and past-paper questions. Use <strong>Ask AI</strong> on a page, section or selection to explore an idea.</p><div class="callout callout-tip"><span class="callout-title">Quiz 2 · Weeks 5–8</span><p><a href="curriculum/quiz-2-study-route.html">Open the Quiz 2 practice sets</a>. These follow the supplied weekly video topics. The older topic map and full banks used provisional week assignments.</p></div><div class="hero-stats"><div><b>12</b><span>weeks</span></div><div><b>{len(manifest)}</b><span>paper occurrences</span></div><div><b>{len([p for p in pages if p.startswith("notes/concepts/")])}</b><span>concept notes</span></div></div><h2>Start with a question</h2><div class="resource-list"><a class="resource-card" href="past-paper-topics.html"><span class="resource-meta">Historical topic labels</span><h2>Browse the earlier question index</h2><p>For Quiz 2, use the new practice sets and screenshot-scoped classification.</p><span class="resource-action">Browse past-paper topics →</span></a><a class="resource-card" href="eli12/eli12-start.html"><span class="resource-meta">ELI12 · Weeks 1–4</span><h2>Computer vision in plain language</h2><p>Build an intuitive first picture, then follow the links into the full report and exam notes.</p><span class="resource-action">Open the ELI12 notes →</span></a></div><h2>Weekly notes, exam guides and past papers</h2><div class="resource-grid">{''.join(cards)}</div><h2>Reference</h2><ul>{links}</ul>"""
 
 # ----------------------------------------------------------------------------- main
 def main() -> int:
@@ -855,6 +858,16 @@ def main() -> int:
         soup = BeautifulSoup(body, "html.parser")
         rewrite_links(soup, p, resolver, internal)
         convert_callouts(soup)
+        # Older banks and maps use an inferred syllabus that conflicts with the
+        # student's video list. Preserve those sources but direct exam revision
+        # to the independently scoped pages.
+        w_existing = week_of(p)
+        if (p.rel == "past-paper-topics.md" or
+            (w_existing in (5, 6, 7, 8, 9) and p.rel.endswith(("-questions.md", "-report.md", "-exam-notes.md")))):
+            target = quote(posixpath.relpath("curriculum/quiz-2-study-route.html", posixpath.dirname(p.out) or "."))
+            notice = BeautifulSoup(f'<div class="callout callout-warning"><span class="callout-title">Week labels need review</span><p>Some older week assignments were inferred before the course video list was supplied. For Quiz 2 use the <a href="{target}">screenshot-scoped study sets</a>: detection is Week 6, RNNs Week 7, and visual attention and Transformers Week 8.</p></div>', "html.parser")
+            heading = soup.find("h1")
+            (heading.insert_after(notice) if heading else soup.insert(0,notice))
         if re.fullmatch(r"question-bank/week-\d+-questions\.md", p.rel):
             annotate_questions(soup, p, a2t, dup_report)
         # Metadata chips from front matter.

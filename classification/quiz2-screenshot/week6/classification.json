@@ -1,0 +1,5838 @@
+{
+  "course": "DA5006 Deep Learning for Computer Vision",
+  "week": 6,
+  "classification_basis": "Screenshot scope: pre-deep-learning and early CNN object detection; R-CNN/Fast R-CNN/Faster R-CNN; YOLO/SSD; CNN segmentation.",
+  "source_bundle": "PYQs/extracted/DL(CV) Extraction Bundle",
+  "counts": {
+    "included": 108,
+    "out_of_scope": 571,
+    "needs_review": 49,
+    "total": 728
+  },
+  "questions": [
+    {
+      "id": "da5006_2024T1_ET_AN-q160",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q161",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q162",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 162,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q163",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 163,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q164",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q165",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q166",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q167",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q168",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q169",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q170",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q171",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 171,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q172",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 172,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q173",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 173,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q174",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 174,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q175",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 175,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q176",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q177",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 177,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q178",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 178,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q179",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 179,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q180",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 180,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q181",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 181,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q182",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 182,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q183",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 183,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q184",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 184,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q185",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 185,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q186",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 186,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q187",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 187,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q188",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 188,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q189",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 189,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q190",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 190,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q191",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 191,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q192",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 192,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q193",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 193,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q194",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 194,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q195",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 195,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q196",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 196,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q197",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 197,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q198",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 198,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q199",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 199,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q200",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 200,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q201",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 201,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q202",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 202,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_ET_AN-q203",
+      "paper": "da5006_2024T1_ET_AN.md",
+      "question": 203,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q159",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 159,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q160",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q161",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q162",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 162,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q163",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 163,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q164",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q165",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q166",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 166,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q167",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q168",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q169",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q170",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q171",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 171,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q172",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q173",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 173,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q174",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 174,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q175",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 175,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q176",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q177",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 177,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q178",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 178,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q179",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 179,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q180",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 180,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q1_NA-q181",
+      "paper": "da5006_2024T1_Q1_NA.md",
+      "question": 181,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q149",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 149,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q150",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 150,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q151",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 151,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q152",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 152,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q153",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 153,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q154",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 154,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q155",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 155,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q156",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 156,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q157",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 157,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q158",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 158,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q159",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 159,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q160",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 160,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q161",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q162",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 162,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q163",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 163,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q164",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q165",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 165,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q166",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q167",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q168",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q169",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q170",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q171",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 171,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q172",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q173",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 173,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q174",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 174,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q175",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 175,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T1_Q2_NA-q176",
+      "paper": "da5006_2024T1_Q2_NA.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q249",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 249,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q250",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 250,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q251",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 251,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q252",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 252,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q253",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 253,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q254",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 254,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q255",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 255,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q256",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 256,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q257",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 257,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q258",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 258,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q259",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 259,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q260",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 260,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q261",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 261,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q262",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 262,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q263",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 263,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q264",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 264,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q265",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 265,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q266",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 266,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q267",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 267,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q268",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 268,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q269",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 269,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q270",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 270,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q271",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 271,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q272",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 272,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q273",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 273,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q274",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 274,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q275",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 275,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q276",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 276,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q277",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 277,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q278",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 278,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q279",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 279,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q280",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 280,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q281",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 281,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_ET_AN-q282",
+      "paper": "da5006_2024T2_ET_AN.md",
+      "question": 282,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q81",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 81,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q82",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 82,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q83",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 83,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q84",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 84,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q85",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 85,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q86",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 86,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q87",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 87,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q88",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 88,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q89",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 89,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q90",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 90,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q91",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 91,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q92",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 92,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q93",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 93,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q94",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 94,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q95",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 95,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q96",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 96,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q97",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 97,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q98",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 98,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q99",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 99,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q100",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 100,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q101",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 101,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q102",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 102,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q103",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 103,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q104",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 104,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q105",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 105,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q106",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 106,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q107",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 107,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q108",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 108,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q1_NA-q109",
+      "paper": "da5006_2024T2_Q1_NA.md",
+      "question": 109,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q117",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 117,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q118",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 118,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q119",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 119,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q120",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 120,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q121",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 121,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q122",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 122,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q123",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 123,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q124",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 124,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q125",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 125,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q126",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 126,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q127",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 127,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q128",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 128,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q129",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 129,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q130",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 130,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q131",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 131,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q132",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 132,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q133",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 133,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q134",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 134,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q135",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 135,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q136",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 136,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q137",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 137,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q138",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 138,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q139",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 139,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q140",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 140,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q141",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 141,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q142",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 142,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q143",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 143,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q144",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 144,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T2_Q2_NA-q145",
+      "paper": "da5006_2024T2_Q2_NA.md",
+      "question": 145,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q198",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 198,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q199",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 199,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q200",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 200,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q201",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 201,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q202",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 202,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q203",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 203,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q204",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 204,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q205",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 205,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q206",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 206,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q207",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 207,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q208",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 208,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q209",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 209,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q210",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 210,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q211",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 211,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q212",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 212,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q213",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 213,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q214",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 214,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q215",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 215,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q216",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 216,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q217",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 217,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q218",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 218,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q219",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 219,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q220",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 220,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q221",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 221,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_ET_AN-q222",
+      "paper": "da5006_2024T3_ET_AN.md",
+      "question": 222,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q143",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 143,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q144",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 144,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q145",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 145,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q146",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 146,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q147",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 147,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q148",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 148,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q149",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 149,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q150",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 150,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q151",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 151,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q152",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 152,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q153",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 153,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q154",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 154,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q155",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 155,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q156",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 156,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q157",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 157,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q158",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 158,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q159",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 159,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q160",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q161",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q162",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 162,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q163",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 163,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q164",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q165",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q166",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q167",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q168",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q169",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q170",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q171",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 171,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q1_NA-q172",
+      "paper": "da5006_2024T3_Q1_NA.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q132",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 132,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q133",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 133,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q134",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 134,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q135",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 135,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q136",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 136,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q137",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 137,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q138",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 138,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q139",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 139,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q140",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 140,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q141",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 141,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q142",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 142,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q143",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 143,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q144",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 144,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q145",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 145,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q146",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 146,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q147",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 147,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q148",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 148,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q149",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 149,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q150",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 150,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q151",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 151,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q152",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 152,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q153",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 153,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q154",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 154,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q155",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 155,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q156",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 156,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2024T3_Q2_NA-q157",
+      "paper": "da5006_2024T3_Q2_NA.md",
+      "question": 157,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q154",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 154,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q155",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 155,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q156",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 156,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q157",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 157,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q158",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 158,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q159",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 159,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q160",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q161",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q162",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 162,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q163",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 163,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q164",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 164,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q165",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q166",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q167",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q168",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q169",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q170",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q171",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 171,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q172",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q173",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 173,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q174",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 174,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q175",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 175,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q176",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q177",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 177,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q178",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 178,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q179",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 179,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q180",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 180,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q181",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 181,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q182",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 182,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q183",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 183,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q184",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 184,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q185",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 185,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q186",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 186,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q187",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 187,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q188",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 188,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q1_NA-q189",
+      "paper": "da5006_2025T1_Q1_NA.md",
+      "question": 189,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q242",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 242,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q243",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 243,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q244",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 244,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q245",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 245,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q246",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 246,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q247",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 247,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q248",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 248,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q249",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 249,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q250",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 250,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q251",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 251,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q252",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 252,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q253",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 253,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q254",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 254,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q255",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 255,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q256",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 256,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q257",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 257,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q258",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 258,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q259",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 259,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q260",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 260,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q261",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 261,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q262",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 262,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q263",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 263,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q264",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 264,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q265",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 265,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q266",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 266,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q267",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 267,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q268",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 268,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q269",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 269,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q270",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 270,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q271",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 271,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q272",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 272,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q273",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 273,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q274",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 274,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q275",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 275,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q276",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 276,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q277",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 277,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T1_Q2_NA-q278",
+      "paper": "da5006_2025T1_Q2_NA.md",
+      "question": 278,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q83",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 83,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q84",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 84,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q85",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 85,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q86",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 86,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q87",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 87,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q88",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 88,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q89",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 89,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q90",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 90,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q91",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 91,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q92",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 92,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q93",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 93,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q94",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 94,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q95",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 95,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q96",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 96,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q97",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 97,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q98",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 98,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q99",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 99,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q100",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 100,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q101",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 101,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q102",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 102,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q103",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 103,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q104",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 104,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q105",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 105,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q106",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 106,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q107",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 107,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q108",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 108,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q109",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 109,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q110",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 110,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q111",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 111,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q112",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 112,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q113",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 113,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q114",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 114,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q115",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 115,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q116",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 116,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q117",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 117,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q118",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 118,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q119",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 119,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q120",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 120,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q121",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 121,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q122",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 122,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q123",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 123,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q124",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 124,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q125",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 125,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q126",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 126,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q127",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 127,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q128",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 128,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q129",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 129,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q130",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 130,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_AN-q131",
+      "paper": "da5006_2025T2_ET_AN.md",
+      "question": 131,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q156",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 156,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q157",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 157,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q158",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 158,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q159",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 159,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q160",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q161",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q162",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 162,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q163",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 163,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q164",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q165",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q166",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q167",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q168",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q169",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 169,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q170",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 170,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q171",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 171,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q172",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q173",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 173,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q174",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 174,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q175",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 175,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q176",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q177",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 177,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q178",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 178,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q179",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 179,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q180",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 180,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q181",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 181,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q182",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 182,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q183",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 183,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q184",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 184,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q185",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 185,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q186",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 186,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q187",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 187,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q188",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 188,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q189",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 189,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q190",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 190,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q191",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 191,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q192",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 192,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q193",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 193,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q194",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 194,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q195",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 195,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q196",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 196,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q197",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 197,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q198",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 198,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q199",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 199,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q200",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 200,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q201",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 201,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q202",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 202,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q203",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 203,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q204",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 204,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q205",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 205,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q206",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 206,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_ET_FN-q207",
+      "paper": "da5006_2025T2_ET_FN.md",
+      "question": 207,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q157",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 157,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q158",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 158,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q159",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 159,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q160",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q161",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q162",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 162,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q163",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 163,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q164",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q165",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q166",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q167",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q168",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q169",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q170",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q171",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 171,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q172",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q173",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 173,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q174",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 174,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q175",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 175,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q176",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q177",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 177,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q178",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 178,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q179",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 179,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q180",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 180,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q181",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 181,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q182",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 182,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q183",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 183,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q184",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 184,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q185",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 185,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q186",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 186,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q187",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 187,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q188",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 188,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q189",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 189,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q1_NA-q190",
+      "paper": "da5006_2025T2_Q1_NA.md",
+      "question": 190,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q234",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 234,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q235",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 235,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q236",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 236,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q237",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 237,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q238",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 238,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q239",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 239,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q240",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 240,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q241",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 241,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q242",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 242,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q243",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 243,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q244",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 244,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q245",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 245,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q246",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 246,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q247",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 247,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q248",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 248,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q249",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 249,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q250",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 250,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q251",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 251,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q252",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 252,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q253",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 253,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q254",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 254,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q255",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 255,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q256",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 256,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q257",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 257,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q258",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 258,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q259",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 259,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q260",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 260,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q261",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 261,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q262",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 262,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q263",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 263,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q264",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 264,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q265",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 265,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q266",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 266,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q267",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 267,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q268",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 268,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q269",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 269,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q270",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 270,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q271",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 271,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q272",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 272,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q273",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 273,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q274",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 274,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q275",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 275,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q276",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 276,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q277",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 277,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q278",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 278,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q279",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 279,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q280",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 280,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q281",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 281,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q282",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 282,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q283",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 283,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q284",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 284,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T2_Q2_NA-q285",
+      "paper": "da5006_2025T2_Q2_NA.md",
+      "question": 285,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q2",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 2,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q3",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 3,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q4",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 4,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q5",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q6",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 6,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q7",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 7,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q8",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 8,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q9",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 9,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q10",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 10,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q11",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 11,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q12",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 12,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q13",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 13,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q14",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 14,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q15",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 15,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q16",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 16,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q17",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 17,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q18",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 18,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q19",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 19,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_ET_FN-q20",
+      "paper": "da5006_2025T3_ET_FN.md",
+      "question": 20,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q130",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 130,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q131",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 131,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q132",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 132,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q133",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 133,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q134",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 134,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q135",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 135,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q136",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 136,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q137",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 137,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q138",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 138,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q139",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 139,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q140",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 140,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q141",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 141,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q142",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 142,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q143",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 143,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q144",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 144,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q145",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 145,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q146",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 146,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q147",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 147,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q148",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 148,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q149",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 149,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q150",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 150,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q151",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 151,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q152",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 152,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q153",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 153,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q154",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 154,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q155",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 155,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q156",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 156,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q157",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 157,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q158",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 158,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q159",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 159,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q160",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 160,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q161",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 161,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q162",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 162,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q163",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 163,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q164",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 164,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q165",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 165,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q166",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 166,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q167",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 167,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q168",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 168,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q169",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 169,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q170",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 170,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q171",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 171,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q172",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 172,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q173",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 173,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q174",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 174,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q175",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 175,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q176",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 176,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q177",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 177,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q178",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 178,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2025T3_Q2_NA-q179",
+      "paper": "da5006_2025T3_Q2_NA.md",
+      "question": 179,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q2",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 2,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q3",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 3,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q4",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 4,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q5",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q6",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 6,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q7",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 7,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q8",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 8,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q9",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 9,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q10",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 10,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q11",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 11,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q12",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 12,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q13",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 13,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "included",
+      "reason": "Explicit Faster R-CNN proposal or anchor content."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q14",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 14,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q15",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 15,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q16",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 16,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q17",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 17,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q18",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 18,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q19",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 19,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q20",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 20,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q21",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 21,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q22",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 22,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_ET_FN-q23",
+      "paper": "da5006_2026T1_ET_FN.md",
+      "question": 23,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q2",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 2,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q3",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 3,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q4",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 4,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q5",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q6",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 6,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q7",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 7,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q8",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 8,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q9",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 9,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q10",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 10,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q11",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 11,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q12",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 12,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q13",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 13,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q14",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 14,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q1_NA-q15",
+      "paper": "da5006_2026T1_Q1_NA.md",
+      "question": 15,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q2",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 2,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q3",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 3,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q4",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 4,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q5",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q6",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 6,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q7",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 7,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q8",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 8,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q9",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 9,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q10",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 10,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q11",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 11,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q12",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 12,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q13",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 13,
+      "primary_topic": "CNN segmentation",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q14",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 14,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q15",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 15,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q16",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 16,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q17",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 17,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q18",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 18,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q19",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 19,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q20",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 20,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q21",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 21,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q22",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 22,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q23",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 23,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T1_Q2_NA-q24",
+      "paper": "da5006_2026T1_Q2_NA.md",
+      "question": 24,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q2",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 2,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q3",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 3,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q4",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 4,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q5",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q6",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 6,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q7",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 7,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q8",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 8,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q9",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 9,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q10",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 10,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q11",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 11,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q12",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 12,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q13",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 13,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q14",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 14,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q15",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 15,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q16",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 16,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q17",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 17,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q18",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 18,
+      "primary_topic": "detection/segmentation architecture with unclear week placement",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q19",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 19,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q20",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 20,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q21",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 21,
+      "primary_topic": "CNN segmentation",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q22",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 22,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q23",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 23,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q24",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 24,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q25",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 25,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q26",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 26,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q27",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 27,
+      "primary_topic": "CNN segmentation",
+      "status": "needs_review",
+      "reason": "Screenshot names broad detector/segmentation families but does not establish this specific architecture\u2019s lecture placement."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q28",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 28,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q29",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 29,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q30",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 30,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q31",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 31,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q32",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 32,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q33",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 33,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q34",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 34,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q35",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 35,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q36",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 36,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q37",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 37,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_ET_FN-q38",
+      "paper": "da5006_2026T2_ET_FN.md",
+      "question": 38,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q2",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 2,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q3",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 3,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q4",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 4,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q5",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q6",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 6,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q7",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 7,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q8",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 8,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q9",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 9,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q10",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 10,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q11",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 11,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q12",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 12,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q13",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 13,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q1_NA-q14",
+      "paper": "da5006_2026T2_Q1_NA.md",
+      "question": 14,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q2",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 2,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q3",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 3,
+      "primary_topic": "Fast R-CNN / RoI pooling",
+      "status": "included",
+      "reason": "Explicit Fast R-CNN or RoI-pooling content."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q4",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 4,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q5",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 5,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q6",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 6,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q7",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 7,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q8",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 8,
+      "primary_topic": "Fast R-CNN / RoI pooling",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q9",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 9,
+      "primary_topic": "CNN segmentation",
+      "status": "included",
+      "reason": "Segmentation formulation or CNN segmentation task."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q10",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 10,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q11",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 11,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q12",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 12,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q13",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 13,
+      "primary_topic": "single-stage detection (YOLO/SSD)",
+      "status": "included",
+      "reason": "Explicit single-stage detector content."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q14",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 14,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q15",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 15,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q16",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 16,
+      "primary_topic": "Faster R-CNN / RPN / anchors",
+      "status": "needs_review",
+      "reason": "Related to single-stage detection, but the screenshot does not name this specific method."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q17",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 17,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q18",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 18,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q19",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 19,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q20",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 20,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q21",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 21,
+      "primary_topic": "other DL(CV) topic",
+      "status": "out_of_scope",
+      "reason": "Outside Week 6 syllabus."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q22",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 22,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    },
+    {
+      "id": "da5006_2026T2_Q2_NA-q23",
+      "paper": "da5006_2026T2_Q2_NA.md",
+      "question": 23,
+      "primary_topic": "object detection foundations / evaluation",
+      "status": "included",
+      "reason": "Detection task, localization, overlap, suppression, or evaluation."
+    }
+  ]
+}

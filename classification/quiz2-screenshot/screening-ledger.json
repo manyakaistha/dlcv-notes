@@ -1,0 +1,7982 @@
+{
+  "total": 728,
+  "status_counts": {
+    "selected": 91,
+    "unassigned": 396,
+    "candidate_needs_review": 241
+  },
+  "records": [
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821582",
+      "number": 160,
+      "exam_type": "ET",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821587",
+      "number": 161,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821588",
+      "number": 162,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821589",
+      "number": 163,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821590",
+      "number": 164,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821591",
+      "number": 165,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821592",
+      "number": 166,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821593",
+      "number": 167,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821594",
+      "number": 168,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821595",
+      "number": 169,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821596",
+      "number": 170,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821597",
+      "number": 171,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821598",
+      "number": 172,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821599",
+      "number": 173,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821600",
+      "number": 174,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821601",
+      "number": 175,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821602",
+      "number": 176,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821603",
+      "number": 177,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821616",
+      "number": 178,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821617",
+      "number": 179,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821618",
+      "number": 180,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821619",
+      "number": 181,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821620",
+      "number": 182,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821622",
+      "number": 183,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821630",
+      "number": 184,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821621",
+      "number": 185,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821608",
+      "number": 186,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821613",
+      "number": 187,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821614",
+      "number": 188,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821615",
+      "number": 189,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821623",
+      "number": 190,
+      "exam_type": "ET",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821584",
+      "number": 191,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821585",
+      "number": 192,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821586",
+      "number": 193,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821605",
+      "number": 194,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821606",
+      "number": 195,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821607",
+      "number": 196,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821610",
+      "number": 197,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821611",
+      "number": 198,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821612",
+      "number": 199,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821625",
+      "number": 200,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821626",
+      "number": 201,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821628",
+      "number": 202,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question_id": "640653821629",
+      "number": 203,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739731",
+      "number": 159,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739735",
+      "number": 160,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739736",
+      "number": 161,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739737",
+      "number": 162,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739742",
+      "number": 163,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739748",
+      "number": 164,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739749",
+      "number": 165,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739750",
+      "number": 166,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739734",
+      "number": 167,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739741",
+      "number": 168,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739732",
+      "number": 169,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739733",
+      "number": 170,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739738",
+      "number": 171,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739739",
+      "number": 172,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739740",
+      "number": 173,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739729",
+      "number": 174,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739730",
+      "number": 175,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739744",
+      "number": 176,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739745",
+      "number": 177,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739746",
+      "number": 178,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739747",
+      "number": 179,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739752",
+      "number": 180,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q1_NA",
+      "question_id": "640653739753",
+      "number": 181,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766144",
+      "number": 149,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766152",
+      "number": 150,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766153",
+      "number": 151,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766159",
+      "number": 152,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766163",
+      "number": 153,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766164",
+      "number": 154,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766145",
+      "number": 155,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766146",
+      "number": 156,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766147",
+      "number": 157,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766154",
+      "number": 158,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766155",
+      "number": 159,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766156",
+      "number": 160,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766157",
+      "number": 161,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766158",
+      "number": 162,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766160",
+      "number": 163,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6,
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766161",
+      "number": 164,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766162",
+      "number": 165,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766165",
+      "number": 166,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766171",
+      "number": 167,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766149",
+      "number": 168,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766150",
+      "number": 169,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766151",
+      "number": 170,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766167",
+      "number": 171,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766168",
+      "number": 172,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766169",
+      "number": 173,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766170",
+      "number": 174,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766173",
+      "number": 175,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question_id": "640653766174",
+      "number": 176,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904300",
+      "number": 249,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904302",
+      "number": 250,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904303",
+      "number": 251,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904304",
+      "number": 252,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904305",
+      "number": 253,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904306",
+      "number": 254,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904307",
+      "number": 255,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904310",
+      "number": 256,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904321",
+      "number": 257,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904323",
+      "number": 258,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904330",
+      "number": 259,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904301",
+      "number": 260,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904324",
+      "number": 261,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904325",
+      "number": 262,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904312",
+      "number": 263,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904313",
+      "number": 264,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904314",
+      "number": 265,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904315",
+      "number": 266,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904316",
+      "number": 267,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904317",
+      "number": 268,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904318",
+      "number": 269,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904319",
+      "number": 270,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904320",
+      "number": 271,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904327",
+      "number": 272,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904328",
+      "number": 273,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904329",
+      "number": 274,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904308",
+      "number": 275,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904309",
+      "number": 276,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904322",
+      "number": 277,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904332",
+      "number": 278,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904331",
+      "number": 279,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904333",
+      "number": 280,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904334",
+      "number": 281,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question_id": "640653904335",
+      "number": 282,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829644",
+      "number": 81,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829647",
+      "number": 82,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829673",
+      "number": 83,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829645",
+      "number": 84,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829648",
+      "number": 85,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829649",
+      "number": 86,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829654",
+      "number": 87,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829655",
+      "number": 88,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829663",
+      "number": 89,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829669",
+      "number": 90,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829670",
+      "number": 91,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829671",
+      "number": 92,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829672",
+      "number": 93,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829676",
+      "number": 94,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829646",
+      "number": 95,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829653",
+      "number": 96,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829674",
+      "number": 97,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829675",
+      "number": 98,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829651",
+      "number": 99,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829652",
+      "number": 100,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829657",
+      "number": 101,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829658",
+      "number": 102,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829659",
+      "number": 103,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829661",
+      "number": 104,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829662",
+      "number": 105,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829665",
+      "number": 106,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829666",
+      "number": 107,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829667",
+      "number": 108,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q1_NA",
+      "question_id": "640653829668",
+      "number": 109,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856578",
+      "number": 117,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856579",
+      "number": 118,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856580",
+      "number": 119,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856584",
+      "number": 120,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856589",
+      "number": 121,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856590",
+      "number": 122,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856597",
+      "number": 123,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856598",
+      "number": 124,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856599",
+      "number": 125,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856600",
+      "number": 126,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856601",
+      "number": 127,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856603",
+      "number": 128,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856604",
+      "number": 129,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856605",
+      "number": 130,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856607",
+      "number": 131,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        6,
+        7,
+        8
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856608",
+      "number": 132,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856581",
+      "number": 133,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856582",
+      "number": 134,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856583",
+      "number": 135,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856586",
+      "number": 136,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856587",
+      "number": 137,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856588",
+      "number": 138,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856592",
+      "number": 139,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856593",
+      "number": 140,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856594",
+      "number": 141,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856595",
+      "number": 142,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856596",
+      "number": 143,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856602",
+      "number": 144,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question_id": "640653856606",
+      "number": 145,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046050",
+      "number": 198,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046051",
+      "number": 199,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046053",
+      "number": 200,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046054",
+      "number": 201,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046055",
+      "number": 202,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046060",
+      "number": 203,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046061",
+      "number": 204,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046063",
+      "number": 205,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046064",
+      "number": 206,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046070",
+      "number": 207,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046071",
+      "number": 208,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046072",
+      "number": 209,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046073",
+      "number": 210,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046074",
+      "number": 211,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046076",
+      "number": 212,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046052",
+      "number": 213,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046062",
+      "number": 214,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046057",
+      "number": 215,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046058",
+      "number": 216,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046059",
+      "number": 217,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046065",
+      "number": 218,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046075",
+      "number": 219,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046067",
+      "number": 220,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046068",
+      "number": 221,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question_id": "6406531046069",
+      "number": 222,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994479",
+      "number": 143,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994480",
+      "number": 144,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994483",
+      "number": 145,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994486",
+      "number": 146,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994487",
+      "number": 147,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994490",
+      "number": 148,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994498",
+      "number": 149,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994504",
+      "number": 150,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994505",
+      "number": 151,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994509",
+      "number": 152,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994481",
+      "number": 153,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994482",
+      "number": 154,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994485",
+      "number": 155,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994488",
+      "number": 156,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994506",
+      "number": 157,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994492",
+      "number": 158,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994493",
+      "number": 159,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994494",
+      "number": 160,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994496",
+      "number": 161,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994497",
+      "number": 162,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994500",
+      "number": 163,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994501",
+      "number": 164,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994502",
+      "number": 165,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994503",
+      "number": 166,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994477",
+      "number": 167,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994478",
+      "number": 168,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994484",
+      "number": 169,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994489",
+      "number": 170,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994507",
+      "number": 171,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q1_NA",
+      "question_id": "640653994508",
+      "number": 172,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031065",
+      "number": 132,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031066",
+      "number": 133,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031068",
+      "number": 134,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031069",
+      "number": 135,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031070",
+      "number": 136,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031071",
+      "number": 137,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031072",
+      "number": 138,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031073",
+      "number": 139,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031074",
+      "number": 140,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031075",
+      "number": 141,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031076",
+      "number": 142,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031078",
+      "number": 143,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031079",
+      "number": 144,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031081",
+      "number": 145,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031082",
+      "number": 146,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031083",
+      "number": 147,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031085",
+      "number": 148,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031086",
+      "number": 149,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031080",
+      "number": 150,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031084",
+      "number": 151,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031077",
+      "number": 152,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031088",
+      "number": 153,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031089",
+      "number": 154,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031090",
+      "number": 155,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031091",
+      "number": 156,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question_id": "6406531031092",
+      "number": 157,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130610",
+      "number": 154,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130611",
+      "number": 155,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130617",
+      "number": 156,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130622",
+      "number": 157,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130639",
+      "number": 158,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130640",
+      "number": 159,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130645",
+      "number": 160,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130612",
+      "number": 161,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130616",
+      "number": 162,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130619",
+      "number": 163,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130620",
+      "number": 164,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130623",
+      "number": 165,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130630",
+      "number": 166,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130636",
+      "number": 167,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130637",
+      "number": 168,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130641",
+      "number": 169,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130642",
+      "number": 170,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130643",
+      "number": 171,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130644",
+      "number": 172,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130649",
+      "number": 173,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130613",
+      "number": 174,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130614",
+      "number": 175,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130615",
+      "number": 176,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130618",
+      "number": 177,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130621",
+      "number": 178,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130638",
+      "number": 179,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130625",
+      "number": 180,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130626",
+      "number": 181,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130628",
+      "number": 182,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130629",
+      "number": 183,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130632",
+      "number": 184,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130633",
+      "number": 185,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130634",
+      "number": 186,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130635",
+      "number": 187,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130647",
+      "number": 188,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q1_NA",
+      "question_id": "6406531130648",
+      "number": 189,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168216",
+      "number": 242,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168217",
+      "number": 243,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168218",
+      "number": 244,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168219",
+      "number": 245,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168220",
+      "number": 246,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168221",
+      "number": 247,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168222",
+      "number": 248,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168223",
+      "number": 249,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168224",
+      "number": 250,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168225",
+      "number": 251,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168226",
+      "number": 252,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168227",
+      "number": 253,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168229",
+      "number": 254,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168230",
+      "number": 255,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168231",
+      "number": 256,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168232",
+      "number": 257,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168228",
+      "number": 258,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168233",
+      "number": 259,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168234",
+      "number": 260,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168235",
+      "number": 261,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168237",
+      "number": 262,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168238",
+      "number": 263,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168239",
+      "number": 264,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168240",
+      "number": 265,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168241",
+      "number": 266,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168242",
+      "number": 267,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168244",
+      "number": 268,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168245",
+      "number": 269,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168247",
+      "number": 270,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168248",
+      "number": 271,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168249",
+      "number": 272,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168250",
+      "number": 273,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168252",
+      "number": 274,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168253",
+      "number": 275,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168254",
+      "number": 276,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168255",
+      "number": 277,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question_id": "6406531168256",
+      "number": 278,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431343",
+      "number": 83,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431344",
+      "number": 84,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431345",
+      "number": 85,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431346",
+      "number": 86,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431347",
+      "number": 87,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431348",
+      "number": 88,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431349",
+      "number": 89,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431350",
+      "number": 90,
+      "exam_type": "ET",
+      "selected_week": 8,
+      "candidate_weeks": [],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431351",
+      "number": 91,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431352",
+      "number": 92,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431353",
+      "number": 93,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431354",
+      "number": 94,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431355",
+      "number": 95,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431356",
+      "number": 96,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431357",
+      "number": 97,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431358",
+      "number": 98,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431359",
+      "number": 99,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431360",
+      "number": 100,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431361",
+      "number": 101,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431362",
+      "number": 102,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431363",
+      "number": 103,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431364",
+      "number": 104,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431365",
+      "number": 105,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431366",
+      "number": 106,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431370",
+      "number": 107,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431371",
+      "number": 108,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431368",
+      "number": 109,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431369",
+      "number": 110,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431373",
+      "number": 111,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431374",
+      "number": 112,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431375",
+      "number": 113,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431376",
+      "number": 114,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431378",
+      "number": 115,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431379",
+      "number": 116,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431380",
+      "number": 117,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431381",
+      "number": 118,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431382",
+      "number": 119,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431383",
+      "number": 120,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431384",
+      "number": 121,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431385",
+      "number": 122,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431386",
+      "number": 123,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431387",
+      "number": 124,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431388",
+      "number": 125,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431390",
+      "number": 126,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431391",
+      "number": 127,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431392",
+      "number": 128,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431393",
+      "number": 129,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431394",
+      "number": 130,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question_id": "6406531431395",
+      "number": 131,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422535",
+      "number": 156,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422536",
+      "number": 157,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422537",
+      "number": 158,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422538",
+      "number": 159,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422539",
+      "number": 160,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422540",
+      "number": 161,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422541",
+      "number": 162,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422542",
+      "number": 163,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422543",
+      "number": 164,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422544",
+      "number": 165,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422545",
+      "number": 166,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422546",
+      "number": 167,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422547",
+      "number": 168,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422548",
+      "number": 169,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422549",
+      "number": 170,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422550",
+      "number": 171,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422551",
+      "number": 172,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422552",
+      "number": 173,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422553",
+      "number": 174,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422554",
+      "number": 175,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422555",
+      "number": 176,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422556",
+      "number": 177,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422557",
+      "number": 178,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422558",
+      "number": 179,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422559",
+      "number": 180,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422560",
+      "number": 181,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422561",
+      "number": 182,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422562",
+      "number": 183,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422573",
+      "number": 184,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422564",
+      "number": 185,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422565",
+      "number": 186,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422575",
+      "number": 187,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422576",
+      "number": 188,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422577",
+      "number": 189,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422578",
+      "number": 190,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422567",
+      "number": 191,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422568",
+      "number": 192,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422569",
+      "number": 193,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422570",
+      "number": 194,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422571",
+      "number": 195,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422572",
+      "number": 196,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422580",
+      "number": 197,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422581",
+      "number": 198,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422582",
+      "number": 199,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422583",
+      "number": 200,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422584",
+      "number": 201,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422585",
+      "number": 202,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422586",
+      "number": 203,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422587",
+      "number": 204,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422588",
+      "number": 205,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422589",
+      "number": 206,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question_id": "6406531422590",
+      "number": 207,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279499",
+      "number": 157,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279500",
+      "number": 158,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279501",
+      "number": 159,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279502",
+      "number": 160,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279503",
+      "number": 161,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279504",
+      "number": 162,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279505",
+      "number": 163,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279506",
+      "number": 164,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279507",
+      "number": 165,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279508",
+      "number": 166,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279509",
+      "number": 167,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279510",
+      "number": 168,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279511",
+      "number": 169,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279512",
+      "number": 170,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279513",
+      "number": 171,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279514",
+      "number": 172,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279515",
+      "number": 173,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279516",
+      "number": 174,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279517",
+      "number": 175,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279518",
+      "number": 176,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279519",
+      "number": 177,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279520",
+      "number": 178,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279530",
+      "number": 179,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279531",
+      "number": 180,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279532",
+      "number": 181,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279533",
+      "number": 182,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279534",
+      "number": 183,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279535",
+      "number": 184,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279522",
+      "number": 185,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279523",
+      "number": 186,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279525",
+      "number": 187,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279526",
+      "number": 188,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279528",
+      "number": 189,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q1_NA",
+      "question_id": "6406531279529",
+      "number": 190,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333785",
+      "number": 234,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333786",
+      "number": 235,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333787",
+      "number": 236,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333788",
+      "number": 237,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333789",
+      "number": 238,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333790",
+      "number": 239,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333791",
+      "number": 240,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333792",
+      "number": 241,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333793",
+      "number": 242,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333794",
+      "number": 243,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333795",
+      "number": 244,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333796",
+      "number": 245,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333797",
+      "number": 246,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333798",
+      "number": 247,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333799",
+      "number": 248,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333800",
+      "number": 249,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333801",
+      "number": 250,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333803",
+      "number": 251,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333804",
+      "number": 252,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333806",
+      "number": 253,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333807",
+      "number": 254,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333808",
+      "number": 255,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333809",
+      "number": 256,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333810",
+      "number": 257,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333811",
+      "number": 258,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333813",
+      "number": 259,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333814",
+      "number": 260,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333816",
+      "number": 261,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333817",
+      "number": 262,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333818",
+      "number": 263,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333819",
+      "number": 264,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333821",
+      "number": 265,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333822",
+      "number": 266,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333823",
+      "number": 267,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333824",
+      "number": 268,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333825",
+      "number": 269,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333827",
+      "number": 270,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333828",
+      "number": 271,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333829",
+      "number": 272,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333830",
+      "number": 273,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333831",
+      "number": 274,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333832",
+      "number": 275,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333833",
+      "number": 276,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333834",
+      "number": 277,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333836",
+      "number": 278,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333837",
+      "number": 279,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333838",
+      "number": 280,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333839",
+      "number": 281,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333840",
+      "number": 282,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333841",
+      "number": 283,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333842",
+      "number": 284,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question_id": "6406531333843",
+      "number": 285,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862816",
+      "number": 2,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862817",
+      "number": 3,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862818",
+      "number": 4,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862819",
+      "number": 5,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862820",
+      "number": 6,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862821",
+      "number": 7,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862822",
+      "number": 8,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862823",
+      "number": 9,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862824",
+      "number": 10,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862825",
+      "number": 11,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862826",
+      "number": 12,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862827",
+      "number": 13,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862828",
+      "number": 14,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862829",
+      "number": 15,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862830",
+      "number": 16,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862831",
+      "number": 17,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862832",
+      "number": 18,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862833",
+      "number": 19,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question_id": "6406531862834",
+      "number": 20,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815722",
+      "number": 130,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815723",
+      "number": 131,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815724",
+      "number": 132,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815725",
+      "number": 133,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815726",
+      "number": 134,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815727",
+      "number": 135,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815728",
+      "number": 136,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815729",
+      "number": 137,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815730",
+      "number": 138,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815731",
+      "number": 139,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815732",
+      "number": 140,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815733",
+      "number": 141,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815734",
+      "number": 142,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815735",
+      "number": 143,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815739",
+      "number": 144,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815736",
+      "number": 145,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815737",
+      "number": 146,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815738",
+      "number": 147,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815741",
+      "number": 148,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815742",
+      "number": 149,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815743",
+      "number": 150,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815744",
+      "number": 151,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815745",
+      "number": 152,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815746",
+      "number": 153,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815748",
+      "number": 154,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815749",
+      "number": 155,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815751",
+      "number": 156,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815752",
+      "number": 157,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815753",
+      "number": 158,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815754",
+      "number": 159,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815756",
+      "number": 160,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815757",
+      "number": 161,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815758",
+      "number": 162,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815759",
+      "number": 163,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815760",
+      "number": 164,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815762",
+      "number": 165,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815763",
+      "number": 166,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815764",
+      "number": 167,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815765",
+      "number": 168,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815766",
+      "number": 169,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815767",
+      "number": 170,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815768",
+      "number": 171,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815769",
+      "number": 172,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815771",
+      "number": 173,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815772",
+      "number": 174,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815773",
+      "number": 175,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815774",
+      "number": 176,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815775",
+      "number": 177,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815776",
+      "number": 178,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question_id": "6406531815777",
+      "number": 179,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136817",
+      "number": 2,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136818",
+      "number": 3,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136819",
+      "number": 4,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136820",
+      "number": 5,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136821",
+      "number": 6,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136822",
+      "number": 7,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136823",
+      "number": 8,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136824",
+      "number": 9,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136825",
+      "number": 10,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136826",
+      "number": 11,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136827",
+      "number": 12,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136828",
+      "number": 13,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136829",
+      "number": 14,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136830",
+      "number": 15,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136831",
+      "number": 16,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136832",
+      "number": 17,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136833",
+      "number": 18,
+      "exam_type": "ET",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136834",
+      "number": 19,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136835",
+      "number": 20,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136836",
+      "number": 21,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136837",
+      "number": 22,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question_id": "6406532136838",
+      "number": 23,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961516",
+      "number": 2,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961522",
+      "number": 3,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961523",
+      "number": 4,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961524",
+      "number": 5,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961529",
+      "number": 6,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961517",
+      "number": 7,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961518",
+      "number": 8,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961519",
+      "number": 9,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961520",
+      "number": 10,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961521",
+      "number": 11,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961525",
+      "number": 12,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961526",
+      "number": 13,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961527",
+      "number": 14,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q1_NA",
+      "question_id": "6406531961528",
+      "number": 15,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040089",
+      "number": 2,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040090",
+      "number": 3,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040091",
+      "number": 4,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040092",
+      "number": 5,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040093",
+      "number": 6,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040094",
+      "number": 7,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040095",
+      "number": 8,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040096",
+      "number": 9,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040097",
+      "number": 10,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040098",
+      "number": 11,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040099",
+      "number": 12,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040100",
+      "number": 13,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040101",
+      "number": 14,
+      "exam_type": "Q2",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040102",
+      "number": 15,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040103",
+      "number": 16,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040104",
+      "number": 17,
+      "exam_type": "Q2",
+      "selected_week": 6,
+      "candidate_weeks": [],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040105",
+      "number": 18,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040106",
+      "number": 19,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040107",
+      "number": 20,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040108",
+      "number": 21,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040109",
+      "number": 22,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040110",
+      "number": 23,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question_id": "6406532040111",
+      "number": 24,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270041",
+      "number": 2,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270042",
+      "number": 3,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270043",
+      "number": 4,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270044",
+      "number": 5,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270045",
+      "number": 6,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270046",
+      "number": 7,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270047",
+      "number": 8,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270048",
+      "number": 9,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270049",
+      "number": 10,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270050",
+      "number": 11,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270051",
+      "number": 12,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270052",
+      "number": 13,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270053",
+      "number": 14,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270054",
+      "number": 15,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270055",
+      "number": 16,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270056",
+      "number": 17,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270057",
+      "number": 18,
+      "exam_type": "ET",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270058",
+      "number": 19,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270059",
+      "number": 20,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270060",
+      "number": 21,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270061",
+      "number": 22,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270062",
+      "number": 23,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270063",
+      "number": 24,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270064",
+      "number": 25,
+      "exam_type": "ET",
+      "selected_week": 6,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270065",
+      "number": 26,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270066",
+      "number": 27,
+      "exam_type": "ET",
+      "selected_week": 8,
+      "candidate_weeks": [],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270067",
+      "number": 28,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270068",
+      "number": 29,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270069",
+      "number": 30,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270070",
+      "number": 31,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270071",
+      "number": 32,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270072",
+      "number": 33,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270073",
+      "number": 34,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270074",
+      "number": 35,
+      "exam_type": "ET",
+      "selected_week": 7,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "selected",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270075",
+      "number": 36,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270076",
+      "number": 37,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question_id": "6406532270077",
+      "number": 38,
+      "exam_type": "ET",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166253",
+      "number": 2,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166258",
+      "number": 3,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166259",
+      "number": 4,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166260",
+      "number": 5,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166265",
+      "number": 6,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166254",
+      "number": 7,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166255",
+      "number": 8,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166256",
+      "number": 9,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166257",
+      "number": 10,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166261",
+      "number": 11,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166262",
+      "number": 12,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166263",
+      "number": 13,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q1_NA",
+      "question_id": "6406532166264",
+      "number": 14,
+      "exam_type": "Q1",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": true
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194382",
+      "number": 2,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194385",
+      "number": 3,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194386",
+      "number": 4,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194387",
+      "number": 5,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194388",
+      "number": 6,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194389",
+      "number": 7,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194391",
+      "number": 8,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194392",
+      "number": 9,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5,
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194394",
+      "number": 10,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194383",
+      "number": 11,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194384",
+      "number": 12,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194390",
+      "number": 13,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194393",
+      "number": 14,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        7
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194395",
+      "number": 15,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194396",
+      "number": 16,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [],
+      "status": "unassigned",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194397",
+      "number": 17,
+      "exam_type": "Q2",
+      "selected_week": 8,
+      "candidate_weeks": [
+        8
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194398",
+      "number": 18,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194399",
+      "number": 19,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194400",
+      "number": 20,
+      "exam_type": "Q2",
+      "selected_week": 5,
+      "candidate_weeks": [
+        5
+      ],
+      "status": "selected",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194401",
+      "number": 21,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194402",
+      "number": 22,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question_id": "6406532194403",
+      "number": 23,
+      "exam_type": "Q2",
+      "selected_week": null,
+      "candidate_weeks": [
+        6,
+        8
+      ],
+      "status": "candidate_needs_review",
+      "visual_review": false
+    }
+  ]
+}

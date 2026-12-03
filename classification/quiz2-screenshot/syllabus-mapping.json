@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "course": "da5006",
+  "headings": [
+    {
+      "id": "W05-H01",
+      "week": 5,
+      "title": "Quiz 2 \u2014 Confirmed Week 5\u20138 Video Topics",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 7
+    },
+    {
+      "id": "W05-H02",
+      "week": 5,
+      "title": "Week 5: CNN architectures, fine-tuning and visualization",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 22
+    },
+    {
+      "id": "W05-H03",
+      "week": 5,
+      "title": "Week 6: object detection and segmentation",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 26
+    },
+    {
+      "id": "W05-H04",
+      "week": 5,
+      "title": "Week 7: recurrent models and video",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 30
+    },
+    {
+      "id": "W05-H05",
+      "week": 5,
+      "title": "Week 8: visual attention and Transformers",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 34
+    },
+    {
+      "id": "W06-H01",
+      "week": 6,
+      "title": "Quiz 2 \u2014 Confirmed Week 5\u20138 Video Topics",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 7
+    },
+    {
+      "id": "W06-H02",
+      "week": 6,
+      "title": "Week 5: CNN architectures, fine-tuning and visualization",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 22
+    },
+    {
+      "id": "W06-H03",
+      "week": 6,
+      "title": "Week 6: object detection and segmentation",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 26
+    },
+    {
+      "id": "W06-H04",
+      "week": 6,
+      "title": "Week 7: recurrent models and video",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 30
+    },
+    {
+      "id": "W06-H05",
+      "week": 6,
+      "title": "Week 8: visual attention and Transformers",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 34
+    },
+    {
+      "id": "W07-H01",
+      "week": 7,
+      "title": "Quiz 2 \u2014 Confirmed Week 5\u20138 Video Topics",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 7
+    },
+    {
+      "id": "W07-H02",
+      "week": 7,
+      "title": "Week 5: CNN architectures, fine-tuning and visualization",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 22
+    },
+    {
+      "id": "W07-H03",
+      "week": 7,
+      "title": "Week 6: object detection and segmentation",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 26
+    },
+    {
+      "id": "W07-H04",
+      "week": 7,
+      "title": "Week 7: recurrent models and video",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 30
+    },
+    {
+      "id": "W07-H05",
+      "week": 7,
+      "title": "Week 8: visual attention and Transformers",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 34
+    },
+    {
+      "id": "W08-H01",
+      "week": 8,
+      "title": "Quiz 2 \u2014 Confirmed Week 5\u20138 Video Topics",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 7
+    },
+    {
+      "id": "W08-H02",
+      "week": 8,
+      "title": "Week 5: CNN architectures, fine-tuning and visualization",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 22
+    },
+    {
+      "id": "W08-H03",
+      "week": 8,
+      "title": "Week 6: object detection and segmentation",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 26
+    },
+    {
+      "id": "W08-H04",
+      "week": 8,
+      "title": "Week 7: recurrent models and video",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 30
+    },
+    {
+      "id": "W08-H05",
+      "week": 8,
+      "title": "Week 8: visual attention and Transformers",
+      "source": "curriculum/quiz2-syllabus-weeks-5-8.md",
+      "line": 34
+    }
+  ],
+  "topics": [
+    {
+      "id": "w5-screenshot",
+      "label": "Week 5 video topics",
+      "patterns": [
+        "\\b(?:inception|googlenet|resnet|residual network|mobilenet|efficientnet|densenet|grad.cam|fine.tun|transfer learning|saliency map)\\b"
+      ],
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "id": "w6-screenshot",
+      "label": "Week 6 video topics",
+      "patterns": [
+        "\\b(?:object detection|detector|r.cnn|region proposal|rpn|yolo|ssd|bounding box|intersection over union|segmentation|segnet|mask r.cnn)\\b"
+      ],
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "id": "w7-screenshot",
+      "label": "Week 7 video topics",
+      "patterns": [
+        "\\b(?:recurrent|rnn|lstm|gru|backpropagation through time|bptt|video understanding)\\b"
+      ],
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "id": "w8-screenshot",
+      "label": "Week 8 video topics",
+      "patterns": [
+        "\\b(?:attention|transformer|captioning|visual question answering|vqa|visual dialog|query.key.value)\\b"
+      ],
+      "heading_ids": [
+        "W08-H05"
+      ]
+    }
+  ]
+}

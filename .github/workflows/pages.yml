@@ -23,6 +23,8 @@ jobs:
         run: uv run scripts/check_render.py --warn-only
       - name: Crawl the built site
         run: uv run scripts/check_links.py _site
+      - name: Check Quiz 2 source questions and coverage
+        run: uv run scripts/check_quiz2_sets.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

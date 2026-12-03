@@ -1,0 +1,4639 @@
+{
+  "schema_version": 1,
+  "seed": "42",
+  "fraction": 0.1,
+  "strata": [
+    {
+      "course": "da5006",
+      "disposition": "include_week_1_to_5",
+      "population": 13,
+      "sample": 2
+    },
+    {
+      "course": "da5006",
+      "disposition": "later_week",
+      "population": 98,
+      "sample": 10
+    }
+  ],
+  "records": [
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766163",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040093",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031089",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168221",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333823",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821601",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766162",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040111",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431379",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031090",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333832",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815734",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    }
+  ],
+  "needs_review": [
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821582",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821587",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821588",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821589",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821590",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821591",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821592",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821593",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821594",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821595",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821596",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821599",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821602",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821603",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821616",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821617",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821618",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821619",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821620",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821622",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821630",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821621",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821608",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821613",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821614",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821584",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821605",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821606",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821607",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821610",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821611",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821612",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821628",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_ET_AN",
+      "course": "da5006",
+      "question_id": "640653821629",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739731",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739735",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739736",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739737",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739742",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739748",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739749",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739750",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739734",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739741",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739732",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739733",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739738",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739739",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739740",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739729",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739730",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739744",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739745",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739746",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739747",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739752",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653739753",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766144",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766153",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766164",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766145",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766146",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766147",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766154",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766155",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766157",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766158",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766160",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766161",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766165",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766171",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766149",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766150",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766151",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766167",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766168",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766169",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766170",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766173",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653766174",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904300",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904302",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904303",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904305",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904306",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904307",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904310",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904321",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904323",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904330",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904301",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904324",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904325",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904312",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904313",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904314",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904315",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904316",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904317",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904318",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904319",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904320",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904327",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904328",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904329",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904308",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904309",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904322",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904331",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904333",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904334",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_ET_AN",
+      "course": "da5006",
+      "question_id": "640653904335",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829644",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829647",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829673",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829645",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829648",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829649",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829654",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829655",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829663",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829669",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829670",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829671",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829672",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829676",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829646",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829653",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829674",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829675",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829651",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829652",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829657",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829658",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829659",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829661",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829662",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829665",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829666",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829667",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653829668",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856578",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856579",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856580",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856584",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856589",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856590",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856597",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856598",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856599",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856600",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856601",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856604",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856605",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856607",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856608",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856582",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856583",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856586",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856587",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856588",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856592",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856593",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856594",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856595",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856596",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "640653856602",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046051",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046053",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046054",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046055",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046060",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046061",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046063",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046064",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046071",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046072",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046073",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046074",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046076",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046052",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046062",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046057",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046058",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046059",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046065",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046075",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046067",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046068",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531046069",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994479",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994480",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994483",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994486",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994487",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994490",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994498",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994504",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994505",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994509",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994481",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994482",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994485",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994488",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994506",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994492",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994493",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994494",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994496",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994497",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994500",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994501",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994502",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994503",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994477",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994478",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994484",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994489",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994507",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q1_NA",
+      "course": "da5006",
+      "question_id": "640653994508",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031065",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031066",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031068",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031069",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031070",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031071",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031072",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031074",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031075",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031076",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031078",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031079",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031082",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031083",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031085",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031086",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031080",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2024T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531031088",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130610",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130611",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130617",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130622",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130639",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130640",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130645",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130612",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130616",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130619",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130620",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130623",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130630",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130636",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130637",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130641",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130642",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130643",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130644",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130649",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130613",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130614",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130615",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130618",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130621",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130638",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130625",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130626",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130628",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130629",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130632",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130633",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130634",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130635",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130647",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531130648",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168216",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168218",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168219",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168220",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168224",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168225",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168226",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168230",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168231",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168232",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168228",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168234",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168237",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168238",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168239",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168240",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168241",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168242",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168244",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168245",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168247",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168248",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168249",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168250",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168252",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168253",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168254",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168255",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531168256",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431343",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431344",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431345",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431347",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431348",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431349",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431350",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431351",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431352",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431353",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431354",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431357",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431358",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431359",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431360",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431361",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431362",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431363",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431364",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431365",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431366",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431370",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431371",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431368",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431369",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431373",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431374",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431375",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431376",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431378",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431380",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431382",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431384",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431385",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431387",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431390",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431391",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431392",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431393",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431394",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_AN",
+      "course": "da5006",
+      "question_id": "6406531431395",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422535",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422536",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422537",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422538",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422539",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422540",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422541",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422542",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422543",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422544",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422545",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422546",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422547",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422550",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422551",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422552",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422553",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422554",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422555",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422556",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422558",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422559",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422560",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422561",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422562",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422573",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422564",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422565",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422575",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422576",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422577",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422578",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422567",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422568",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422569",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422570",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422571",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422572",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422580",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422581",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422582",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422583",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422584",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422585",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422586",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422587",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422588",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422589",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531422590",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279499",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279500",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279501",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279502",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279503",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279504",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279505",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279506",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279507",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279508",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279509",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279510",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279511",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279512",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279513",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279514",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279515",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279516",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279517",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279518",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279519",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279520",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279530",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279531",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279532",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279533",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279534",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279535",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279522",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279523",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279525",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279526",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279528",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531279529",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333785",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333786",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333789",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333790",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333792",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333793",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333794",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333795",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333798",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333800",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333803",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333804",
+      "disposition": "ambiguous",
+      "heading_ids": [
+        "W07-H04",
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333806",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333813",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333814",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333816",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333817",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333818",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333819",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333821",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333827",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531333836",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862816",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862817",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862818",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862819",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862820",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862821",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862822",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862823",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862824",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862825",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862826",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862827",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862828",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862829",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862830",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862831",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862832",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862833",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_ET_FN",
+      "course": "da5006",
+      "question_id": "6406531862834",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815722",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815723",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815726",
+      "disposition": "include_week_1_to_5",
+      "heading_ids": [
+        "W05-H02"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815727",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815729",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815730",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815731",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815732",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815735",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815739",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W06-H03"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815737",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815738",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815741",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815742",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815743",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815744",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815745",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815746",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815748",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815749",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815751",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815752",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815753",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815754",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815756",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815762",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815763",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815764",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815765",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815766",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815767",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815768",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815769",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815771",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815772",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815773",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815774",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815775",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815776",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2025T3_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406531815777",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136817",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136818",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136819",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136820",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136821",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136822",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136823",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136824",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136825",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136826",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136827",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136829",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136830",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136831",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136832",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136833",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136834",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136835",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136836",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136837",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532136838",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961522",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961523",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961524",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961529",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961517",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961518",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961519",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961520",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961521",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961525",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961526",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961527",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406531961528",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040089",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040092",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040094",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040095",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040096",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040098",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040099",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040100",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040101",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040102",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040103",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040104",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040105",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040106",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040107",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T1_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532040110",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270041",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270042",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270043",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270044",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270045",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270046",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270047",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270048",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270049",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270050",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270051",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270052",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270053",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270059",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270060",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270061",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270062",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270063",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270064",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270065",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270066",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270067",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270068",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270069",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270070",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270071",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270072",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270073",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270074",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W07-H04"
+      ]
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270075",
+      "disposition": "later_week",
+      "heading_ids": [
+        "W08-H05"
+      ]
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270076",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_ET_FN",
+      "course": "da5006",
+      "question_id": "6406532270077",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166258",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166259",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166260",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166265",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166254",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166255",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166256",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166257",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166261",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166262",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166263",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q1_NA",
+      "course": "da5006",
+      "question_id": "6406532166264",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194382",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194385",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194387",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194388",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194391",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194392",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194394",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194390",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194393",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194395",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194396",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194397",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194398",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194399",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    },
+    {
+      "paper_id": "da5006_2026T2_Q2_NA",
+      "course": "da5006",
+      "question_id": "6406532194402",
+      "disposition": "ambiguous",
+      "heading_ids": []
+    }
+  ]
+}

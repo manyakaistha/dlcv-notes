@@ -1,0 +1,465 @@
+{
+  "5": [
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 2,
+      "question_id": "6406532040089"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 3,
+      "question_id": "6406532040090"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 4,
+      "question_id": "6406532040091"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 5,
+      "question_id": "6406532040092"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 6,
+      "question_id": "6406532040093"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 7,
+      "question_id": "6406532040094"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 8,
+      "question_id": "6406532040095"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 9,
+      "question_id": "6406532040096"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 16,
+      "question_id": "6406532040103"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 21,
+      "question_id": "6406532040108"
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question": 6,
+      "question_id": "6406532194388"
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question": 12,
+      "question_id": "6406532194384"
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question": 20,
+      "question_id": "6406532194400"
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question": 150,
+      "question_id": "640653766152"
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question": 151,
+      "question_id": "640653766153"
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question": 158,
+      "question_id": "640653766154"
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question": 118,
+      "question_id": "640653856579"
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question": 119,
+      "question_id": "640653856580"
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question": 141,
+      "question_id": "6406531031075"
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question": 150,
+      "question_id": "6406531031080"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 244,
+      "question_id": "6406531168218"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 255,
+      "question_id": "6406531168230"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 260,
+      "question_id": "6406531168234"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 249,
+      "question_id": "6406531333800"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 134,
+      "question_id": "6406531815726"
+    }
+  ],
+  "6": [
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 131,
+      "question_id": "6406531815723"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 132,
+      "question_id": "6406531815724"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 133,
+      "question_id": "6406531815725"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 10,
+      "question_id": "6406532040097"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 11,
+      "question_id": "6406532040098"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 13,
+      "question_id": "6406532040100"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 15,
+      "question_id": "6406532270054"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 16,
+      "question_id": "6406532270055"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 25,
+      "question_id": "6406532270064"
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question": 94,
+      "question_id": "6406531431354"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 247,
+      "question_id": "6406531168221"
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question": 279,
+      "question_id": "640653904331"
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question": 14,
+      "question_id": "6406532136829"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 249,
+      "question_id": "6406531168223"
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question": 174,
+      "question_id": "640653821600"
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question": 140,
+      "question_id": "6406531031074"
+    },
+    {
+      "paper": "da5006_2024T2_ET_AN",
+      "question": 259,
+      "question_id": "640653904330"
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question": 19,
+      "question_id": "6406532136834"
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question": 205,
+      "question_id": "6406531046063"
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question": 133,
+      "question_id": "640653856581"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 17,
+      "question_id": "6406532040104"
+    }
+  ],
+  "7": [
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question": 148,
+      "question_id": "6406531031085"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 258,
+      "question_id": "6406531168228"
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question": 153,
+      "question_id": "6406531031088"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 253,
+      "question_id": "6406531168227"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 245,
+      "question_id": "6406531333796"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 141,
+      "question_id": "6406531815733"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 147,
+      "question_id": "6406531815738"
+    },
+    {
+      "paper": "da5006_2026T1_Q2_NA",
+      "question": 14,
+      "question_id": "6406532040101"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 151,
+      "question_id": "6406531815744"
+    },
+    {
+      "paper": "da5006_2025T3_Q2_NA",
+      "question": 152,
+      "question_id": "6406531815745"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 256,
+      "question_id": "6406531333809"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 265,
+      "question_id": "6406531168240"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 267,
+      "question_id": "6406531168242"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 265,
+      "question_id": "6406531333821"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 269,
+      "question_id": "6406531333825"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 274,
+      "question_id": "6406531168252"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 278,
+      "question_id": "6406531168256"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 243,
+      "question_id": "6406531333794"
+    },
+    {
+      "paper": "da5006_2024T3_ET_AN",
+      "question": 203,
+      "question_id": "6406531046060"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 26,
+      "question_id": "6406532270065"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 17,
+      "question_id": "6406532270056"
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question": 15,
+      "question_id": "6406532136830"
+    },
+    {
+      "paper": "da5006_2025T3_ET_FN",
+      "question": 19,
+      "question_id": "6406531862833"
+    },
+    {
+      "paper": "da5006_2025T2_ET_FN",
+      "question": 178,
+      "question_id": "6406531422557"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 35,
+      "question_id": "6406532270074"
+    }
+  ],
+  "8": [
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question": 164,
+      "question_id": "640653766161"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 252,
+      "question_id": "6406531168226"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 241,
+      "question_id": "6406531333792"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 247,
+      "question_id": "6406531333798"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 270,
+      "question_id": "6406531333827"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 277,
+      "question_id": "6406531333834"
+    },
+    {
+      "paper": "da5006_2024T1_Q2_NA",
+      "question": 152,
+      "question_id": "640653766159"
+    },
+    {
+      "paper": "da5006_2024T2_Q2_NA",
+      "question": 131,
+      "question_id": "640653856607"
+    },
+    {
+      "paper": "da5006_2024T3_Q2_NA",
+      "question": 151,
+      "question_id": "6406531031084"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 248,
+      "question_id": "6406531333799"
+    },
+    {
+      "paper": "da5006_2026T2_Q2_NA",
+      "question": 17,
+      "question_id": "6406532194397"
+    },
+    {
+      "paper": "da5006_2025T1_Q2_NA",
+      "question": 257,
+      "question_id": "6406531168232"
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question": 160,
+      "question_id": "640653821582"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 18,
+      "question_id": "6406532270057"
+    },
+    {
+      "paper": "da5006_2026T2_ET_FN",
+      "question": 27,
+      "question_id": "6406532270066"
+    },
+    {
+      "paper": "da5006_2025T2_ET_AN",
+      "question": 90,
+      "question_id": "6406531431350"
+    },
+    {
+      "paper": "da5006_2024T1_ET_AN",
+      "question": 190,
+      "question_id": "640653821623"
+    },
+    {
+      "paper": "da5006_2026T1_ET_FN",
+      "question": 18,
+      "question_id": "6406532136833"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 273,
+      "question_id": "6406531333830"
+    },
+    {
+      "paper": "da5006_2025T2_Q2_NA",
+      "question": 276,
+      "question_id": "6406531333833"
+    }
+  ]
+}
